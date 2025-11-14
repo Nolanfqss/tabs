@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bloc">
+        <p>blabla</p>
+    </div>
+
+    <button id="changerCouleur">Changer la couleur</button>
+
+    <button id="toggleImageButton">Afficher l'image</button>
+    <img id="imgToggle" src="Hand.jpg" alt="image de Hand">
+
+    <p id="title"></p>
+    <button onclick="changerText()">Changer le texte</button>
+    <button onclick="changerImage()">Changer l'image</button>
+    <img id="imageTitle" src="jjjj.jpg" alt="image">
+
+    <h2>Menu Tabs</h2>
+
+    <div class="tabs">
+        <button class="tab-btn active" data-tab="tab1">Onglet 1</button>
+        <button class="tab-btn" data-tab="tab2">Onglet 2</button>
+        <button class="tab-btn" data-tab="tab3">Onglet 3</button>
+    </div>
+
+    <div class="tab-content active" id="tab1">
+        <h3>Handball</h3>
+        <p>Le handball est un sport collectif où deux équipes de sept joueurs s'affrontent pour marquer des buts en lançant le ballon dans le but adverse. Il combine vitesse, stratégie et contact physique dans un jeu dynamique et intense.</p>
+    </div>
+
+    <div class="tab-content" id="tab2">
+        <h3> HBARPF</h3>
+        <p>Le HB ARPF 95 est un club de handball basé à Roissy-en-France, regroupant plusieurs équipes de jeunes et seniors. Il propose différentes pratiques comme le handball classique, le beach hand et HandEnsemble, avec son équipe senior masculine évoluant en Nationale 2.</p>
+    </div>
+
+    <div class="tab-content" id="tab3">
+        <h3>- 18</h3>
+        <p>Cette photo montre les -18 du club ce qualifiant pour la saison prochaine en nationale</p>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
